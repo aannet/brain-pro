@@ -9,7 +9,7 @@ tags: [sdlc, adoption, agents, governance]
 status: read
 rating: null
 tldr: "Le CTO de Proton juge que l'entreprise est restée à « utiliser les LLM pour accélérer l'existant » et qu'il faut repenser tout le cycle de vie, l'ingénieur devenant celui qui encadre et améliore les agents."
-related: [the-ai-native-sdlc-playbook, two-years-of-ai-in-software-development, what-makes-a-good-software-factory]
+related: [the-ai-native-sdlc-playbook, two-years-of-ai-in-software-development, what-makes-a-good-software-factory, clay-map-agents-draft-people-shape]
 tools: []
 ---
 
